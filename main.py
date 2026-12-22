@@ -4,15 +4,13 @@ import ipaddress
 from urllib.parse import urlparse
 from datetime import datetime
 
-# ==========================================
-#       DJIBOUTI CYBERSHIELD
+# ====================================================
+#       DJIBOUTI CYBERSHIELD      par Mohamed Houmed
 #       Version 1.0
-# ==========================================
+# ====================================================
 
 APP_NAME = "DJIBOUTI CYBERSHIELD"
 
-# Domaines officiels à renseigner uniquement
-# après vérification auprès des organismes concernés.
 OFFICIAL_DOMAINS = {
     "waafi": [],
     "d-money": [],
